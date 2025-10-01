@@ -1,0 +1,75 @@
+[
+  {
+    "ContainingType": "PROVAH1.Controllers.AlunoController",
+    "Method": "RegistrarCandidato",
+    "RelativePath": "api/Aluno/Adicionar Candidato",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "alunomodels",
+        "Type": "PROVAH1.Models.Alunos",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PROVAH1.Controllers.AlunoController",
+    "Method": "ListarCandidatos",
+    "RelativePath": "api/Aluno/Mostrar Candidatos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PROVAH1.Controllers.VotosController",
+    "Method": "ListarVotos",
+    "RelativePath": "api/Votos/Mostrar Votos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PROVAH1.Controllers.VotosController",
+    "Method": "RegistrarVoto",
+    "RelativePath": "api/Votos/Registrar Voto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "votosmodels",
+        "Type": "PROVAH1.Models.Votos",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PROVAH1.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[PROVAH1.WeatherForecast, PROVAH1, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
